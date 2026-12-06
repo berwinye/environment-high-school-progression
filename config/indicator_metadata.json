@@ -1,0 +1,34 @@
+{
+  "domains": {
+    "Econ": ["lnGDPpc", "lnIncome", "Urban", "Tertiary"],
+    "Edu": ["TeacherStudent", "lnEduExp", "SeniorTeacher", "MasterTeacher", "EduExpStudent"],
+    "Env": ["PM25", "SO2", "NOx", "AOD", "BC", "GoodAirDays", "Ventilation", "GarbageTreatment", "SolidWasteUtilization"]
+  },
+  "fields": {
+    "lnGDPpc": "Log GDP per capita",
+    "lnIncome": "Log disposable income per capita",
+    "Urban": "Urbanization rate",
+    "Tertiary": "Tertiary industry share",
+    "TeacherStudent": "Students per teacher",
+    "lnEduExp": "Log education expenditure",
+    "SeniorTeacher": "Associate-senior teacher share",
+    "MasterTeacher": "Master's-only teacher share",
+    "EduExpStudent": "Education expenditure per student",
+    "PM25": "PM2.5",
+    "SO2": "Sulfur dioxide emissions",
+    "NOx": "Nitrogen oxide emissions",
+    "AOD": "Aerosol optical depth",
+    "BC": "Black carbon indicator",
+    "GoodAirDays": "Acceptable air-quality days share",
+    "Ventilation": "Ventilation coefficient",
+    "GarbageTreatment": "Municipal waste treatment rate",
+    "SolidWasteUtilization": "Industrial waste utilization indicator"
+  },
+  "outcomes": {
+    "ErbenRate": "China second-tier qualification rate",
+    "GraduationRate": "US high-school graduation rate",
+    "YibenRate": "China first-tier qualification rate",
+    "ScorePercent": "Score percentage"
+  },
+  "targets": ["ErbenRate", "GraduationRate"]
+}

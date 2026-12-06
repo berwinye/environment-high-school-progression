@@ -1,0 +1,206 @@
+{
+  "panels": [
+    {
+      "file": "data/clean_panel/cn_data/economic_clean.csv",
+      "columns": [
+        "Province",
+        "Year",
+        "lnGDPpc",
+        "lnIncome",
+        "Urban",
+        "Tertiary"
+      ],
+      "region_column": "Province",
+      "rows": 560,
+      "regions": 28,
+      "year_min": 2005,
+      "year_max": 2024,
+      "missing_by_field": {
+        "lnGDPpc": 0,
+        "lnIncome": 0,
+        "Urban": 0,
+        "Tertiary": 0
+      },
+      "sha256": "d66013d284249c79b1f4f104514bd88d4fbc975a4f340a808490b892ee8ded83"
+    },
+    {
+      "file": "data/clean_panel/cn_data/education_clean.csv",
+      "columns": [
+        "Province",
+        "Year",
+        "TeacherStudent",
+        "lnEduExp",
+        "SeniorTeacher",
+        "MasterTeacher",
+        "EduExpStudent"
+      ],
+      "region_column": "Province",
+      "rows": 588,
+      "regions": 28,
+      "year_min": 2004,
+      "year_max": 2024,
+      "missing_by_field": {
+        "TeacherStudent": 0,
+        "lnEduExp": 0,
+        "SeniorTeacher": 0,
+        "MasterTeacher": 0,
+        "EduExpStudent": 0
+      },
+      "sha256": "38a72ba8e57683537745c7e691ff78506c7812711b45e8453aa333ef11896a5f"
+    },
+    {
+      "file": "data/clean_panel/cn_data/environment_clean.csv",
+      "columns": [
+        "Province",
+        "Year",
+        "PM25",
+        "SO2",
+        "NOx",
+        "AOD",
+        "BC",
+        "GoodAirDays",
+        "Ventilation",
+        "GarbageTreatment",
+        "SolidWasteUtilization"
+      ],
+      "region_column": "Province",
+      "rows": 728,
+      "regions": 28,
+      "year_min": 2000,
+      "year_max": 2025,
+      "missing_by_field": {
+        "PM25": 0,
+        "SO2": 0,
+        "NOx": 0,
+        "AOD": 0,
+        "BC": 0,
+        "GoodAirDays": 0,
+        "Ventilation": 0,
+        "GarbageTreatment": 0,
+        "SolidWasteUtilization": 0
+      },
+      "sha256": "80557be8c29263b6340e0a5d5ec9cecd32686f8b8adca1aec584fe31ef60f939"
+    },
+    {
+      "file": "data/clean_panel/cn_data/gaokao_outcomes_clean.csv",
+      "columns": [
+        "Province",
+        "Year",
+        "YibenRate",
+        "ErbenRate",
+        "ScorePercent"
+      ],
+      "region_column": "Province",
+      "rows": 324,
+      "regions": 27,
+      "year_min": 2014,
+      "year_max": 2025,
+      "missing_by_field": {
+        "YibenRate": 0,
+        "ErbenRate": 0,
+        "ScorePercent": 324
+      },
+      "sha256": "86abeb2a440ab677496848e6287f148a35f1a88565c10c9a81b50c73d1458c2a"
+    },
+    {
+      "file": "data/clean_panel/uk_data/economic_clean.csv",
+      "columns": [
+        "State",
+        "Year",
+        "lnGDPpc",
+        "lnIncome",
+        "Urban",
+        "Tertiary"
+      ],
+      "region_column": "State",
+      "rows": 1250,
+      "regions": 50,
+      "year_min": 2000,
+      "year_max": 2024,
+      "missing_by_field": {
+        "lnGDPpc": 0,
+        "lnIncome": 0,
+        "Urban": 1250,
+        "Tertiary": 0
+      },
+      "sha256": "e76c6fd198b838f76feafb898cf05d10e232df8a8f170f0e1b8ad920ac5324dd"
+    },
+    {
+      "file": "data/clean_panel/uk_data/education_clean.csv",
+      "columns": [
+        "State",
+        "Year",
+        "TeacherStudent",
+        "lnEduExp",
+        "SeniorTeacher",
+        "MasterTeacher",
+        "EduExpStudent"
+      ],
+      "region_column": "State",
+      "rows": 1275,
+      "regions": 51,
+      "year_min": 2000,
+      "year_max": 2024,
+      "missing_by_field": {
+        "TeacherStudent": 0,
+        "lnEduExp": 0,
+        "SeniorTeacher": 1275,
+        "MasterTeacher": 0,
+        "EduExpStudent": 0
+      },
+      "sha256": "aa12aa43529030601941abbe9de3708a20e8f49abf830d644580f2e7f5e2530b"
+    },
+    {
+      "file": "data/clean_panel/uk_data/environment_clean.csv",
+      "columns": [
+        "State",
+        "Year",
+        "PM25",
+        "SO2",
+        "NOx",
+        "AOD",
+        "BC",
+        "GoodAirDays",
+        "Ventilation",
+        "GarbageTreatment",
+        "SolidWasteUtilization"
+      ],
+      "region_column": "State",
+      "rows": 1250,
+      "regions": 50,
+      "year_min": 2000,
+      "year_max": 2024,
+      "missing_by_field": {
+        "PM25": 0,
+        "SO2": 0,
+        "NOx": 0,
+        "AOD": 0,
+        "BC": 0,
+        "GoodAirDays": 0,
+        "Ventilation": 0,
+        "GarbageTreatment": 1250,
+        "SolidWasteUtilization": 0
+      },
+      "sha256": "a43a100dc07b82014e55e4cea28db17aed09e39b324afe9bc3c04937675f9f8b"
+    },
+    {
+      "file": "data/clean_panel/uk_data/outcomes_clean.csv",
+      "columns": [
+        "State",
+        "Year",
+        "GraduationRate",
+        "ScorePercent"
+      ],
+      "region_column": "State",
+      "rows": 550,
+      "regions": 50,
+      "year_min": 2014,
+      "year_max": 2024,
+      "missing_by_field": {
+        "GraduationRate": 0,
+        "ScorePercent": 0
+      },
+      "sha256": "33dac812e041f39caa57f8737eda57f5a3885b9ad0a407e6054327baf5193336"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+inertia_name,features,description,recommended_targets
+no_history,,No historical outcome features; tests external conditions alone,All targets as weak baseline
+level_lag1,Y_lag1,Previous year's outcome level,RawLevel;LevelZ
+level_lag1_3,Y_lag1;Y_lag2;Y_lag3,Outcome levels from previous 1-3 years,RawLevel;LevelZ;FutureLevel2;FutureLevel2Z;CumulativeDelta3;CumulativeDelta3Z
+level_smooth_1_3,Y_mean_lag1_3,Average outcome level over previous 1-3 years,RawLevel;LevelZ;FutureLevel2;FutureLevel2Z
+change_lag,Y_lag1;Delta_lag1;Delta_mean_lag1_3,Previous level plus recent changes,RawDelta;DeltaZ;PctDelta;PctDeltaZ;FutureDelta2;FutureDelta2Z;CumulativeDelta3;CumulativeDelta3Z
+trend_lag,Y_lag1;Delta_lag1;TrendUp_lag1,Previous level plus previous direction,TrendUp;MultiClassTrend;TrendMagnitude
+full_inertia,Y_lag1;Y_lag2;Y_lag3;Y_mean_lag1_3;Delta_lag1;Delta_lag2;Delta_lag3;Delta_mean_lag1_3;TrendUp_lag1,Full historical outcome inertia design,All targets as rich inertia specification

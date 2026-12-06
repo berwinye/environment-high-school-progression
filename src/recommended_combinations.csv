@@ -1,0 +1,7 @@
+combination_name,econ_window,edu_window,env_window,inertia_design,reason
+all_current_level_lag1_3,current,current,current,level_lag1_3,Simple current-window external conditions plus standard level inertia
+all_current_full_inertia,current,current,current,full_inertia,Simple current-window external conditions plus rich inertia baseline
+all_cumulative_full_inertia,cumulative_0_14,cumulative_0_14,cumulative_0_14,full_inertia,15-year cumulative external-condition baseline with rich inertia
+prior_best_level,long_lag_8_9,current,mid_lag_4_7,level_lag1_3,Prior Task 5 window importance for LevelZ plus level inertia
+prior_best_future,mid_lag_4_7,current,long_lag_8_9,full_inertia,Prior Task 5 window importance for FutureLevel2Z plus rich inertia
+prior_best_cumulative,long_lag_8_9,mid_lag_4_7,mid_lag_4_7,change_lag,Prior Task 5 window importance for CumulativeDelta3Z plus change inertia

@@ -1,0 +1,6 @@
+window_name,econ_feature,edu_feature,env_feature,description
+current,Econ_same,Edu_same,Env_same,Current composite factor
+short_lag_1_3,Econ_early_1_3,Edu_early_1_3,Env_early_1_3,Average of lag 1 to lag 3
+mid_lag_4_7,Econ_mid_4_7,Edu_mid_4_7,Env_mid_4_7,Average of lag 4 to lag 7
+long_lag_8_9,Econ_late_8_9,Edu_late_8_9,Env_late_8_9,Average of lag 8 to lag 9
+cumulative_0_14,Econ_cum0_14,Edu_cum0_14,Env_cum0_14,Average of current year through lag 14
