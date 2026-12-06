@@ -1,0 +1,2 @@
+step,step_label_en,image_path
+2_cum0_14,Cumulative-window model with inertia: economy/environment accumulated from the current year to 14 years earlier + current-year education + previous-year value,/Users/berwin/Desktop/project/gaokao/pro/new_try/open_source/gaokao_indicator_to_results_20261204/results/outputs_cum0_14_educurrent_prediction_and_mask/futurelevel3z_cum0_14_educurrent_clean_zero_slope_heatmap/step2_cum0_14_FutureLevel3Z_median_inertia_domain_threeway/environment_effect_step2_cum0_14_FutureLevel3Z_median_inertia_domain_threeway_clean_zero_slope.png

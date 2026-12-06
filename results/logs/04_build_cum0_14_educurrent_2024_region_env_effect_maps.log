@@ -1,0 +1,24 @@
+                          map_spec          interval Country     mean   median       min      max  positive_share  env_delta_mean  n
+country_2024_env_quantile_interval           q30_q40      CN 0.019120 0.025106 -0.051144 0.042536        0.851852        0.106011 27
+country_2024_env_quantile_interval           q30_q50      CN 0.038009 0.049906 -0.101667 0.084555        0.851852        0.210734 27
+country_2024_env_quantile_interval           q30_q60      CN 0.054032 0.070945 -0.144527 0.120201        0.851852        0.299575 27
+country_2024_env_quantile_interval           q30_q70      CN 0.063713 0.083657 -0.170422 0.141738        0.851852        0.353250 27
+country_2024_env_quantile_interval           q40_q50      CN 0.018888 0.024800 -0.050522 0.042019        0.851852        0.104723 27
+country_2024_env_quantile_interval           q40_q60      CN 0.034912 0.045840 -0.093383 0.077665        0.851852        0.193563 27
+country_2024_env_quantile_interval           q40_q70      CN 0.044593 0.058551 -0.119278 0.099202        0.851852        0.247238 27
+country_2024_env_quantile_interval           q50_q60      CN 0.016024 0.021039 -0.042860 0.035646        0.851852        0.088841 27
+country_2024_env_quantile_interval           q50_q70      CN 0.025704 0.033751 -0.068755 0.057183        0.851852        0.142516 27
+country_2024_env_quantile_interval           q60_q70      CN 0.009681 0.012711 -0.025895 0.021536        0.851852        0.053675 27
+observed_2024_env_plus_country_1sd observed_plus_1sd      CN 0.056153 0.073730 -0.150199 0.124919        0.851852        0.311332 27
+country_2024_env_quantile_interval           q30_q40      US 0.005744 0.005461 -0.001125 0.016423        0.980000        0.027514 50
+country_2024_env_quantile_interval           q30_q50      US 0.016528 0.015715 -0.003237 0.047258        0.980000        0.079174 50
+country_2024_env_quantile_interval           q30_q60      US 0.022797 0.021674 -0.004465 0.065180        0.980000        0.109200 50
+country_2024_env_quantile_interval           q30_q70      US 0.029176 0.027740 -0.005714 0.083420        0.980000        0.139758 50
+country_2024_env_quantile_interval           q40_q50      US 0.010785 0.010254 -0.002112 0.030836        0.980000        0.051661 50
+country_2024_env_quantile_interval           q40_q60      US 0.017053 0.016213 -0.003340 0.048757        0.980000        0.081686 50
+country_2024_env_quantile_interval           q40_q70      US 0.023432 0.022279 -0.004589 0.066997        0.980000        0.112245 50
+country_2024_env_quantile_interval           q50_q60      US 0.006268 0.005960 -0.001228 0.017922        0.980000        0.030025 50
+country_2024_env_quantile_interval           q50_q70      US 0.012648 0.012025 -0.002477 0.036162        0.980000        0.060584 50
+country_2024_env_quantile_interval           q60_q70      US 0.006379 0.006065 -0.001249 0.018240        0.980000        0.030559 50
+observed_2024_env_plus_country_1sd observed_plus_1sd      US 0.035650 0.033895 -0.006982 0.101931        0.980000        0.170770 50
+saved /Users/berwin/Desktop/project/gaokao/pro/new_try/open_source/gaokao_indicator_to_results_20261204/results/outputs_cum0_14_educurrent_prediction_and_mask/region_maps/cum0_14_educurrent_2024_observed_condition_maps

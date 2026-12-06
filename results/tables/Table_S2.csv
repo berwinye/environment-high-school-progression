@@ -1,0 +1,21 @@
+﻿Category,Indicator,China source,US source,Notes
+Outcome,University progression rate,Provincial examination authorities (32–58),/,
+,Adjusted cohort graduation rate,/,NCES; EDFacts; Digest of Education Statistics (59),US 2023–2024: 2022 values
+Economic,GDP per capita,NBS; China Statistical Yearbook (60),"BEA SAGDP; SAINC (61, 62)",
+,Per capita disposable income,NBS; China Statistical Yearbook (60),BEA SAINC (62),
+,Urbanization rate,NBS; China Statistical Yearbook (60),/,
+,Share of the tertiary sector,NBS; China Statistical Yearbook (60),BEA SAGDP (61),Private services and government share
+Education,High-school student-teacher ratio,Ministry of Education statistics (63),NCES CCD (64),US: grades 9–12; teachers at schools serving these grades
+,Education expenditure,Ministry of Education expenditure statistics (65),NCES NPEFS (64),US: TE5; 2022–2023 v1a
+,Share of associate-senior teachers,Ministry of Education statistics (63),/,
+,Share of teachers with a master's degree,Ministry of Education statistics (63),Census ACS 1-year PUMS (66),Master's only
+,Education expenditure per student,"Ministry of Education statistics (65, 63)",NCES NPEFS; CCD (64),US: TE5 / MEMBR
+Environment,PM2.5 concentration,"NBS yearbooks; MEE air-quality reports (60, 67)",EPA AirData (68),
+,Sulfur dioxide emissions,NBS environmental statistics (60),EPA emissions trends (69),
+,Nitrogen oxides emissions,NBS environmental statistics (60),EPA emissions trends (69),
+,Aerosol optical depth,NASA MOD08_M3 v6.1 (70),NASA MOD08_M3 v6.1 (70),550-nm combined AOD
+,Black carbon indicator,NASA MERRA-2 M2TMNXAER v5.12.4 (71),NASA MERRA-2 M2TMNXAER v5.12.4 (71),BCCMASS
+,Share of acceptable air-quality days,"NBS yearbooks; MEE air-quality reports (60, 67)",EPA AirData (68),
+,Ventilation coefficient,ECMWF ERA5 (72),NOAA NARR (73),
+,Municipal waste treatment rate,MOHURD Urban Construction Statistical Yearbook (74),/,
+,Industrial waste utilization indicator,NBS environmental statistics (60),EPA TRI (75),US: TRI proxy

@@ -1,0 +1,27 @@
+Tables written to /Users/berwin/Desktop/project/gaokao/pro/new_try/open_source/gaokao_indicator_to_results_20261204/results/tables
+Figures copied to /Users/berwin/Desktop/project/gaokao/pro/new_try/open_source/gaokao_indicator_to_results_20261204/results/figures
+
+Table S4
+                                      Model_setting  Mean_RMSE  Maximum_RMSE  Mean_MAE  Mean_Corr  N_pred
+                Current-year model without inertia   0.290201      0.402315  0.210449   0.942844     335
+                   Current-year model with inertia   0.269087      0.374832  0.188967   0.950475     335
+       Economic cumulative-window comparison model   0.264962      0.379938  0.174574   0.949062     335
+Model including an environmental cumulative window   0.262710      0.375832  0.171676   0.948168     335
+                   No-environment comparison model   0.261909      0.377085  0.170802   0.949363     335
+
+Table S6
+         Scope  Valid_region_share  Mean_environment_effect  Minimum_effect  Maximum_effect  Positive_region_share
+      Overall            0.046700                 0.103774       -0.045968        0.252129               0.909113
+        China            0.080822                 0.044063       -0.085637        0.179388               0.772615
+United States            0.293956                 0.045764       -0.024945        0.123098               0.933172
+
+Table S7
+       Country  Region_count  Mean_environment_effect   Median   Minimum  Maximum  Variance
+        China            27                 0.063713 0.083657 -0.170422 0.141738  0.005138
+United States            50                 0.029176 0.027740 -0.005714 0.083420  0.000389
+
+Claim checks
+         Scope  Valid_grid_cell_count  Economic_direction_coefficient  Educational_direction_coefficient  Linear_fit_R2  Higher_economy_stronger_environment_effect  Higher_education_weaker_environment_effect
+      Overall                   4203                        0.115429                          -0.297452       0.996647                                        True                                        True
+        China                   7274                        0.082747                          -0.191948       0.985750                                        True                                        True
+United States                  26456                        0.039647                          -0.123595       0.997751                                        True                                        True

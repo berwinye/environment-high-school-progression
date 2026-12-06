@@ -1,0 +1,19 @@
+﻿Factor,Indicator,Description,Processing
+Economic,GDP per capita,Economic output per person,Log; standardize
+,Per capita disposable income,Household income per person,Log; standardize
+,Urbanization rate,Urban population share,Standardize
+,Share of the tertiary sector,Industry structure,Standardize
+Education,High-school student-teacher ratio,Students per teacher,Reverse; standardize
+,Education expenditure,Education spending,Log; standardize
+,Share of associate-senior teachers,Teacher title structure,Standardize
+,Share of teachers with a master's degree,Teacher qualifications,Standardize
+,Education expenditure per student,Spending per student,Standardize
+Environment,PM2.5 concentration,Fine particulate pollution,Reverse; standardize
+,Sulfur dioxide emissions,Sulfur dioxide pollution,Reverse; standardize
+,Nitrogen oxides emissions,Nitrogen oxide pollution,Reverse; standardize
+,Aerosol optical depth,Atmospheric aerosols,Reverse; standardize
+,Black carbon indicator,Black carbon,Reverse; standardize
+,Share of acceptable air-quality days,Air quality,Standardize
+,Ventilation coefficient,Pollutant dispersion,Standardize
+,Municipal waste treatment rate,Waste treatment,Standardize
+,Industrial waste utilization indicator,Waste utilization,Standardize

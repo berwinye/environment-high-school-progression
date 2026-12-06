@@ -1,0 +1,14 @@
+Saved /Users/berwin/Desktop/project/gaokao/pro/new_try/open_source/gaokao_indicator_to_results_20261204/results/outputs_cum0_14_educurrent_prediction_and_mask/region_maps/cum0_14_educurrent_2024_observed_condition_maps/country_context_heatmaps_2024/country_context_2024_environment_effect_heatmaps.png
+Country  env_q30_2024  env_q70_2024  ylag_median_2024  sample_n   radius  component_n  kept_component_n  largest_component_cells  connected_supported_cells  supported_share
+     CN     -0.498039     -0.144790         45.128696      27.0 0.363637          1.0               1.0                  84295.0                    84295.0         0.650424
+     US      0.372773      0.512532         86.000000      50.0 0.277407          1.0               1.0                  99862.0                    99862.0         0.770540
+Country     n    slope  intercept
+     CN 473.0 0.291870   0.530520
+     US 432.0 0.255792   0.572644
+Country     Region  Econ_selected  Edu_selected  Env_selected    Y_lag1
+     CN    Beijing       1.593052      1.772008     -0.637164 73.012069
+     CN   Shandong      -0.213953     -0.210448     -0.830841 67.571327
+     CN      Gansu      -1.023533     -0.001935     -0.035105 44.584988
+     US    Alabama       0.243158      0.005519      0.316900 88.000000
+     US California       0.895848     -0.266245      0.283932 87.000000
+     US   New York       1.197671      0.945901      0.553355 87.000000

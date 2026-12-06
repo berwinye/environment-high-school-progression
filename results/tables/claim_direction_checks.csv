@@ -1,0 +1,4 @@
+﻿Scope,Valid_grid_cell_count,Economic_direction_coefficient,Educational_direction_coefficient,Linear_fit_R2,Higher_economy_stronger_environment_effect,Higher_education_weaker_environment_effect
+Overall,4203,0.1154293845223296,-0.2974520638185649,0.9966468825003477,True,True
+China,7274,0.0827470462478025,-0.19194776716656484,0.9857504820006754,True,True
+United States,26456,0.03964660940548828,-0.12359537486526233,0.9977505487267857,True,True

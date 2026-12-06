@@ -1,0 +1,1662 @@
+{
+  "all_reproduction_checks_passed": true,
+  "checks": [
+    {
+      "check": "eight_analysis_ready_input_panels",
+      "pass": true
+    },
+    {
+      "check": "input_exists_data/clean_panel/cn_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_bytes_data/clean_panel/cn_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_schema_data/clean_panel/cn_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_keys_data/clean_panel/cn_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_coverage_data/clean_panel/cn_data/economic_clean.csv",
+      "pass": true,
+      "rows": 560,
+      "regions": 28,
+      "year_min": 2005,
+      "year_max": 2024
+    },
+    {
+      "check": "input_missing_positions_data/clean_panel/cn_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_numeric_values_data/clean_panel/cn_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_exists_data/clean_panel/cn_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_bytes_data/clean_panel/cn_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_schema_data/clean_panel/cn_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_keys_data/clean_panel/cn_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_coverage_data/clean_panel/cn_data/education_clean.csv",
+      "pass": true,
+      "rows": 588,
+      "regions": 28,
+      "year_min": 2004,
+      "year_max": 2024
+    },
+    {
+      "check": "input_missing_positions_data/clean_panel/cn_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_numeric_values_data/clean_panel/cn_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_exists_data/clean_panel/cn_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_bytes_data/clean_panel/cn_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_schema_data/clean_panel/cn_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_keys_data/clean_panel/cn_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_coverage_data/clean_panel/cn_data/environment_clean.csv",
+      "pass": true,
+      "rows": 728,
+      "regions": 28,
+      "year_min": 2000,
+      "year_max": 2025
+    },
+    {
+      "check": "input_missing_positions_data/clean_panel/cn_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_numeric_values_data/clean_panel/cn_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_exists_data/clean_panel/cn_data/gaokao_outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_bytes_data/clean_panel/cn_data/gaokao_outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_schema_data/clean_panel/cn_data/gaokao_outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_keys_data/clean_panel/cn_data/gaokao_outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_coverage_data/clean_panel/cn_data/gaokao_outcomes_clean.csv",
+      "pass": true,
+      "rows": 324,
+      "regions": 27,
+      "year_min": 2014,
+      "year_max": 2025
+    },
+    {
+      "check": "input_missing_positions_data/clean_panel/cn_data/gaokao_outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_numeric_values_data/clean_panel/cn_data/gaokao_outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_exists_data/clean_panel/uk_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_bytes_data/clean_panel/uk_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_schema_data/clean_panel/uk_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_keys_data/clean_panel/uk_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_coverage_data/clean_panel/uk_data/economic_clean.csv",
+      "pass": true,
+      "rows": 1250,
+      "regions": 50,
+      "year_min": 2000,
+      "year_max": 2024
+    },
+    {
+      "check": "input_missing_positions_data/clean_panel/uk_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_numeric_values_data/clean_panel/uk_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_exists_data/clean_panel/uk_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_bytes_data/clean_panel/uk_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_schema_data/clean_panel/uk_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_keys_data/clean_panel/uk_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_coverage_data/clean_panel/uk_data/education_clean.csv",
+      "pass": true,
+      "rows": 1275,
+      "regions": 51,
+      "year_min": 2000,
+      "year_max": 2024
+    },
+    {
+      "check": "input_missing_positions_data/clean_panel/uk_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_numeric_values_data/clean_panel/uk_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_exists_data/clean_panel/uk_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_bytes_data/clean_panel/uk_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_schema_data/clean_panel/uk_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_keys_data/clean_panel/uk_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_coverage_data/clean_panel/uk_data/environment_clean.csv",
+      "pass": true,
+      "rows": 1250,
+      "regions": 50,
+      "year_min": 2000,
+      "year_max": 2024
+    },
+    {
+      "check": "input_missing_positions_data/clean_panel/uk_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_numeric_values_data/clean_panel/uk_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_exists_data/clean_panel/uk_data/outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_bytes_data/clean_panel/uk_data/outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_schema_data/clean_panel/uk_data/outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_keys_data/clean_panel/uk_data/outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_coverage_data/clean_panel/uk_data/outcomes_clean.csv",
+      "pass": true,
+      "rows": 550,
+      "regions": 50,
+      "year_min": 2014,
+      "year_max": 2024
+    },
+    {
+      "check": "input_missing_positions_data/clean_panel/uk_data/outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "input_numeric_values_data/clean_panel/uk_data/outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "all_41_retained_numeric_fields",
+      "pass": true,
+      "numeric_fields": 41
+    },
+    {
+      "check": "frozen_input_.gitignore",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_README.md",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_config/descriptive_tables.json",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_config/environment_reference.json",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_config/indicator_metadata.json",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_config/input_contract.json",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_config/paper_numbers.json",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_data/clean_panel/cn_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_data/clean_panel/cn_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_data/clean_panel/cn_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_data/clean_panel/cn_data/gaokao_outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_data/clean_panel/uk_data/economic_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_data/clean_panel/uk_data/education_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_data/clean_panel/uk_data/environment_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_data/clean_panel/uk_data/outcomes_clean.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_data/geo/china_provinces.geojson",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_data/geo/usa_all_states_geoboundaries.geojson",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_reference/figures/Figure_1_environment_effect_heatmap.png",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_reference/figures/Figure_2_2024_spatial_map.png",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_reference/figures/Figure_3_2024_country_context_heatmaps.png",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_reference/tables/Table_S4_prediction_performance.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_reference/tables/Table_S5_random_masking.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_reference/tables/Table_S6_heatmap_valid_region.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_reference/tables/Table_S7_map_effect_summary.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_reference/tables/claim_direction_checks.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_requirements.lock.txt",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_run_all.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/build_2024_country_context_heatmaps_with_regions.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/build_cum0_14_educurrent_2024_region_env_effect_maps.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/build_environment_heatmaps.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/build_future3_cum0_14_educurrent_threeway_heatmap_clean_zero_slope.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/build_future3_step2_threeway_heatmaps_clean_zero_slope.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/build_region_environment_effect_maps.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/compile_paper_outputs.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/inertia_design.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/recommended_combinations.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/run_cum0_14_educurrent_prediction_and_mask.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/run_exp24.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/run_exp3.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/run_exp6.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/run_four_step_fixed_domain_cross.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/run_inertia_cross_ablation.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/run_step12_domain_threeway.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/run_submit_missing_table_outputs.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/validate_inputs.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/verify_reproduction.py",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_src/window_design.csv",
+      "pass": true
+    },
+    {
+      "check": "frozen_input_tests/test_package.py",
+      "pass": true
+    },
+    {
+      "check": "S4_schema_and_row_count",
+      "pass": true,
+      "rows": 5
+    },
+    {
+      "check": "S4_reference_Model_setting",
+      "pass": true
+    },
+    {
+      "check": "S4_reference_Mean_RMSE",
+      "pass": true,
+      "max_absolute_difference": 1.7208456881689926e-15
+    },
+    {
+      "check": "S4_reference_Maximum_RMSE",
+      "pass": true,
+      "max_absolute_difference": 2.1094237467877974e-15
+    },
+    {
+      "check": "S4_reference_Mean_MAE",
+      "pass": true,
+      "max_absolute_difference": 3.1086244689504383e-15
+    },
+    {
+      "check": "S4_reference_Mean_Corr",
+      "pass": true,
+      "max_absolute_difference": 3.3306690738754696e-16
+    },
+    {
+      "check": "S4_reference_N_pred",
+      "pass": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "check": "S4_paper_row1_number1",
+      "pass": true,
+      "expected": "0.290",
+      "actual_rounded": "0.290"
+    },
+    {
+      "check": "S4_paper_row1_number2",
+      "pass": true,
+      "expected": "0.402",
+      "actual_rounded": "0.402"
+    },
+    {
+      "check": "S4_paper_row1_number3",
+      "pass": true,
+      "expected": "0.210",
+      "actual_rounded": "0.210"
+    },
+    {
+      "check": "S4_paper_row1_number4",
+      "pass": true,
+      "expected": "0.943",
+      "actual_rounded": "0.943"
+    },
+    {
+      "check": "S4_paper_row1_number5",
+      "pass": true,
+      "expected": "335",
+      "actual_rounded": "335"
+    },
+    {
+      "check": "S4_paper_row2_number1",
+      "pass": true,
+      "expected": "0.269",
+      "actual_rounded": "0.269"
+    },
+    {
+      "check": "S4_paper_row2_number2",
+      "pass": true,
+      "expected": "0.375",
+      "actual_rounded": "0.375"
+    },
+    {
+      "check": "S4_paper_row2_number3",
+      "pass": true,
+      "expected": "0.189",
+      "actual_rounded": "0.189"
+    },
+    {
+      "check": "S4_paper_row2_number4",
+      "pass": true,
+      "expected": "0.950",
+      "actual_rounded": "0.950"
+    },
+    {
+      "check": "S4_paper_row2_number5",
+      "pass": true,
+      "expected": "335",
+      "actual_rounded": "335"
+    },
+    {
+      "check": "S4_paper_row3_number1",
+      "pass": true,
+      "expected": "0.265",
+      "actual_rounded": "0.265"
+    },
+    {
+      "check": "S4_paper_row3_number2",
+      "pass": true,
+      "expected": "0.380",
+      "actual_rounded": "0.380"
+    },
+    {
+      "check": "S4_paper_row3_number3",
+      "pass": true,
+      "expected": "0.175",
+      "actual_rounded": "0.175"
+    },
+    {
+      "check": "S4_paper_row3_number4",
+      "pass": true,
+      "expected": "0.949",
+      "actual_rounded": "0.949"
+    },
+    {
+      "check": "S4_paper_row3_number5",
+      "pass": true,
+      "expected": "335",
+      "actual_rounded": "335"
+    },
+    {
+      "check": "S4_paper_row4_number1",
+      "pass": true,
+      "expected": "0.263",
+      "actual_rounded": "0.263"
+    },
+    {
+      "check": "S4_paper_row4_number2",
+      "pass": true,
+      "expected": "0.376",
+      "actual_rounded": "0.376"
+    },
+    {
+      "check": "S4_paper_row4_number3",
+      "pass": true,
+      "expected": "0.172",
+      "actual_rounded": "0.172"
+    },
+    {
+      "check": "S4_paper_row4_number4",
+      "pass": true,
+      "expected": "0.948",
+      "actual_rounded": "0.948"
+    },
+    {
+      "check": "S4_paper_row4_number5",
+      "pass": true,
+      "expected": "335",
+      "actual_rounded": "335"
+    },
+    {
+      "check": "S4_paper_row5_number1",
+      "pass": true,
+      "expected": "0.262",
+      "actual_rounded": "0.262"
+    },
+    {
+      "check": "S4_paper_row5_number2",
+      "pass": true,
+      "expected": "0.377",
+      "actual_rounded": "0.377"
+    },
+    {
+      "check": "S4_paper_row5_number3",
+      "pass": true,
+      "expected": "0.171",
+      "actual_rounded": "0.171"
+    },
+    {
+      "check": "S4_paper_row5_number4",
+      "pass": true,
+      "expected": "0.949",
+      "actual_rounded": "0.949"
+    },
+    {
+      "check": "S4_paper_row5_number5",
+      "pass": true,
+      "expected": "335",
+      "actual_rounded": "335"
+    },
+    {
+      "check": "S5_schema_and_row_count",
+      "pass": true,
+      "rows": 24
+    },
+    {
+      "check": "S5_reference_Model",
+      "pass": true
+    },
+    {
+      "check": "S5_reference_Masking_rate",
+      "pass": true
+    },
+    {
+      "check": "S5_reference_Scope",
+      "pass": true
+    },
+    {
+      "check": "S5_reference_N_pred",
+      "pass": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "check": "S5_reference_RMSE",
+      "pass": true,
+      "max_absolute_difference": 1.096345236817342e-15
+    },
+    {
+      "check": "S5_reference_MAE",
+      "pass": true,
+      "max_absolute_difference": 1.096345236817342e-15
+    },
+    {
+      "check": "S5_reference_Corr",
+      "pass": true,
+      "max_absolute_difference": 3.3306690738754696e-16
+    },
+    {
+      "check": "S5_reference_Random_seed_count",
+      "pass": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "check": "S5_reference_RMSE_SD_across_seeds",
+      "pass": true,
+      "max_absolute_difference": 6.002143226879753e-16
+    },
+    {
+      "check": "S5_reference_MAE_SD_across_seeds",
+      "pass": true,
+      "max_absolute_difference": 6.999609225566417e-16
+    },
+    {
+      "check": "S5_reference_Corr_SD_across_seeds",
+      "pass": true,
+      "max_absolute_difference": 1.9949319973733282e-16
+    },
+    {
+      "check": "S5_paper_row1_number1",
+      "pass": true,
+      "expected": "335.00",
+      "actual_rounded": "335.00"
+    },
+    {
+      "check": "S5_paper_row1_number2",
+      "pass": true,
+      "expected": "0.263",
+      "actual_rounded": "0.263"
+    },
+    {
+      "check": "S5_paper_row1_number3",
+      "pass": true,
+      "expected": "0.172",
+      "actual_rounded": "0.172"
+    },
+    {
+      "check": "S5_paper_row1_number4",
+      "pass": true,
+      "expected": "0.948",
+      "actual_rounded": "0.948"
+    },
+    {
+      "check": "S5_paper_row2_number1",
+      "pass": true,
+      "expected": "335.00",
+      "actual_rounded": "335.00"
+    },
+    {
+      "check": "S5_paper_row2_number2",
+      "pass": true,
+      "expected": "0.272",
+      "actual_rounded": "0.272"
+    },
+    {
+      "check": "S5_paper_row2_number3",
+      "pass": true,
+      "expected": "0.179",
+      "actual_rounded": "0.179"
+    },
+    {
+      "check": "S5_paper_row2_number4",
+      "pass": true,
+      "expected": "0.943",
+      "actual_rounded": "0.943"
+    },
+    {
+      "check": "S5_paper_row3_number1",
+      "pass": true,
+      "expected": "334.75",
+      "actual_rounded": "334.75"
+    },
+    {
+      "check": "S5_paper_row3_number2",
+      "pass": true,
+      "expected": "0.273",
+      "actual_rounded": "0.273"
+    },
+    {
+      "check": "S5_paper_row3_number3",
+      "pass": true,
+      "expected": "0.180",
+      "actual_rounded": "0.180"
+    },
+    {
+      "check": "S5_paper_row3_number4",
+      "pass": true,
+      "expected": "0.943",
+      "actual_rounded": "0.943"
+    },
+    {
+      "check": "S5_paper_row4_number1",
+      "pass": true,
+      "expected": "333.25",
+      "actual_rounded": "333.25"
+    },
+    {
+      "check": "S5_paper_row4_number2",
+      "pass": true,
+      "expected": "0.275",
+      "actual_rounded": "0.275"
+    },
+    {
+      "check": "S5_paper_row4_number3",
+      "pass": true,
+      "expected": "0.182",
+      "actual_rounded": "0.182"
+    },
+    {
+      "check": "S5_paper_row4_number4",
+      "pass": true,
+      "expected": "0.943",
+      "actual_rounded": "0.943"
+    },
+    {
+      "check": "S5_paper_row5_number1",
+      "pass": true,
+      "expected": "135.00",
+      "actual_rounded": "135.00"
+    },
+    {
+      "check": "S5_paper_row5_number2",
+      "pass": true,
+      "expected": "0.376",
+      "actual_rounded": "0.376"
+    },
+    {
+      "check": "S5_paper_row5_number3",
+      "pass": true,
+      "expected": "0.291",
+      "actual_rounded": "0.291"
+    },
+    {
+      "check": "S5_paper_row5_number4",
+      "pass": true,
+      "expected": "0.847",
+      "actual_rounded": "0.847"
+    },
+    {
+      "check": "S5_paper_row6_number1",
+      "pass": true,
+      "expected": "135.00",
+      "actual_rounded": "135.00"
+    },
+    {
+      "check": "S5_paper_row6_number2",
+      "pass": true,
+      "expected": "0.391",
+      "actual_rounded": "0.391"
+    },
+    {
+      "check": "S5_paper_row6_number3",
+      "pass": true,
+      "expected": "0.306",
+      "actual_rounded": "0.306"
+    },
+    {
+      "check": "S5_paper_row6_number4",
+      "pass": true,
+      "expected": "0.831",
+      "actual_rounded": "0.831"
+    },
+    {
+      "check": "S5_paper_row7_number1",
+      "pass": true,
+      "expected": "135.00",
+      "actual_rounded": "135.00"
+    },
+    {
+      "check": "S5_paper_row7_number2",
+      "pass": true,
+      "expected": "0.394",
+      "actual_rounded": "0.394"
+    },
+    {
+      "check": "S5_paper_row7_number3",
+      "pass": true,
+      "expected": "0.309",
+      "actual_rounded": "0.309"
+    },
+    {
+      "check": "S5_paper_row7_number4",
+      "pass": true,
+      "expected": "0.829",
+      "actual_rounded": "0.829"
+    },
+    {
+      "check": "S5_paper_row8_number1",
+      "pass": true,
+      "expected": "134.85",
+      "actual_rounded": "134.85"
+    },
+    {
+      "check": "S5_paper_row8_number2",
+      "pass": true,
+      "expected": "0.395",
+      "actual_rounded": "0.395"
+    },
+    {
+      "check": "S5_paper_row8_number3",
+      "pass": true,
+      "expected": "0.310",
+      "actual_rounded": "0.310"
+    },
+    {
+      "check": "S5_paper_row8_number4",
+      "pass": true,
+      "expected": "0.828",
+      "actual_rounded": "0.828"
+    },
+    {
+      "check": "S5_paper_row9_number1",
+      "pass": true,
+      "expected": "200.00",
+      "actual_rounded": "200.00"
+    },
+    {
+      "check": "S5_paper_row9_number2",
+      "pass": true,
+      "expected": "0.082",
+      "actual_rounded": "0.082"
+    },
+    {
+      "check": "S5_paper_row9_number3",
+      "pass": true,
+      "expected": "0.062",
+      "actual_rounded": "0.062"
+    },
+    {
+      "check": "S5_paper_row9_number4",
+      "pass": true,
+      "expected": "0.899",
+      "actual_rounded": "0.899"
+    },
+    {
+      "check": "S5_paper_row10_number1",
+      "pass": true,
+      "expected": "200.00",
+      "actual_rounded": "200.00"
+    },
+    {
+      "check": "S5_paper_row10_number2",
+      "pass": true,
+      "expected": "0.081",
+      "actual_rounded": "0.081"
+    },
+    {
+      "check": "S5_paper_row10_number3",
+      "pass": true,
+      "expected": "0.062",
+      "actual_rounded": "0.062"
+    },
+    {
+      "check": "S5_paper_row10_number4",
+      "pass": true,
+      "expected": "0.903",
+      "actual_rounded": "0.903"
+    },
+    {
+      "check": "S5_paper_row11_number1",
+      "pass": true,
+      "expected": "199.75",
+      "actual_rounded": "199.75"
+    },
+    {
+      "check": "S5_paper_row11_number2",
+      "pass": true,
+      "expected": "0.082",
+      "actual_rounded": "0.082"
+    },
+    {
+      "check": "S5_paper_row11_number3",
+      "pass": true,
+      "expected": "0.063",
+      "actual_rounded": "0.063"
+    },
+    {
+      "check": "S5_paper_row11_number4",
+      "pass": true,
+      "expected": "0.902",
+      "actual_rounded": "0.902"
+    },
+    {
+      "check": "S5_paper_row12_number1",
+      "pass": true,
+      "expected": "198.40",
+      "actual_rounded": "198.40"
+    },
+    {
+      "check": "S5_paper_row12_number2",
+      "pass": true,
+      "expected": "0.083",
+      "actual_rounded": "0.083"
+    },
+    {
+      "check": "S5_paper_row12_number3",
+      "pass": true,
+      "expected": "0.063",
+      "actual_rounded": "0.063"
+    },
+    {
+      "check": "S5_paper_row12_number4",
+      "pass": true,
+      "expected": "0.898",
+      "actual_rounded": "0.898"
+    },
+    {
+      "check": "S5_paper_row13_number1",
+      "pass": true,
+      "expected": "335.00",
+      "actual_rounded": "335.00"
+    },
+    {
+      "check": "S5_paper_row13_number2",
+      "pass": true,
+      "expected": "0.262",
+      "actual_rounded": "0.262"
+    },
+    {
+      "check": "S5_paper_row13_number3",
+      "pass": true,
+      "expected": "0.171",
+      "actual_rounded": "0.171"
+    },
+    {
+      "check": "S5_paper_row13_number4",
+      "pass": true,
+      "expected": "0.949",
+      "actual_rounded": "0.949"
+    },
+    {
+      "check": "S5_paper_row14_number1",
+      "pass": true,
+      "expected": "335.00",
+      "actual_rounded": "335.00"
+    },
+    {
+      "check": "S5_paper_row14_number2",
+      "pass": true,
+      "expected": "0.269",
+      "actual_rounded": "0.269"
+    },
+    {
+      "check": "S5_paper_row14_number3",
+      "pass": true,
+      "expected": "0.180",
+      "actual_rounded": "0.180"
+    },
+    {
+      "check": "S5_paper_row14_number4",
+      "pass": true,
+      "expected": "0.945",
+      "actual_rounded": "0.945"
+    },
+    {
+      "check": "S5_paper_row15_number1",
+      "pass": true,
+      "expected": "334.75",
+      "actual_rounded": "334.75"
+    },
+    {
+      "check": "S5_paper_row15_number2",
+      "pass": true,
+      "expected": "0.270",
+      "actual_rounded": "0.270"
+    },
+    {
+      "check": "S5_paper_row15_number3",
+      "pass": true,
+      "expected": "0.183",
+      "actual_rounded": "0.183"
+    },
+    {
+      "check": "S5_paper_row15_number4",
+      "pass": true,
+      "expected": "0.944",
+      "actual_rounded": "0.944"
+    },
+    {
+      "check": "S5_paper_row16_number1",
+      "pass": true,
+      "expected": "333.25",
+      "actual_rounded": "333.25"
+    },
+    {
+      "check": "S5_paper_row16_number2",
+      "pass": true,
+      "expected": "0.272",
+      "actual_rounded": "0.272"
+    },
+    {
+      "check": "S5_paper_row16_number3",
+      "pass": true,
+      "expected": "0.183",
+      "actual_rounded": "0.183"
+    },
+    {
+      "check": "S5_paper_row16_number4",
+      "pass": true,
+      "expected": "0.944",
+      "actual_rounded": "0.944"
+    },
+    {
+      "check": "S5_paper_row17_number1",
+      "pass": true,
+      "expected": "135.00",
+      "actual_rounded": "135.00"
+    },
+    {
+      "check": "S5_paper_row17_number2",
+      "pass": true,
+      "expected": "0.377",
+      "actual_rounded": "0.377"
+    },
+    {
+      "check": "S5_paper_row17_number3",
+      "pass": true,
+      "expected": "0.295",
+      "actual_rounded": "0.295"
+    },
+    {
+      "check": "S5_paper_row17_number4",
+      "pass": true,
+      "expected": "0.849",
+      "actual_rounded": "0.849"
+    },
+    {
+      "check": "S5_paper_row18_number1",
+      "pass": true,
+      "expected": "135.00",
+      "actual_rounded": "135.00"
+    },
+    {
+      "check": "S5_paper_row18_number2",
+      "pass": true,
+      "expected": "0.385",
+      "actual_rounded": "0.385"
+    },
+    {
+      "check": "S5_paper_row18_number3",
+      "pass": true,
+      "expected": "0.301",
+      "actual_rounded": "0.301"
+    },
+    {
+      "check": "S5_paper_row18_number4",
+      "pass": true,
+      "expected": "0.837",
+      "actual_rounded": "0.837"
+    },
+    {
+      "check": "S5_paper_row19_number1",
+      "pass": true,
+      "expected": "135.00",
+      "actual_rounded": "135.00"
+    },
+    {
+      "check": "S5_paper_row19_number2",
+      "pass": true,
+      "expected": "0.386",
+      "actual_rounded": "0.386"
+    },
+    {
+      "check": "S5_paper_row19_number3",
+      "pass": true,
+      "expected": "0.302",
+      "actual_rounded": "0.302"
+    },
+    {
+      "check": "S5_paper_row19_number4",
+      "pass": true,
+      "expected": "0.836",
+      "actual_rounded": "0.836"
+    },
+    {
+      "check": "S5_paper_row20_number1",
+      "pass": true,
+      "expected": "134.85",
+      "actual_rounded": "134.85"
+    },
+    {
+      "check": "S5_paper_row20_number2",
+      "pass": true,
+      "expected": "0.388",
+      "actual_rounded": "0.388"
+    },
+    {
+      "check": "S5_paper_row20_number3",
+      "pass": true,
+      "expected": "0.303",
+      "actual_rounded": "0.303"
+    },
+    {
+      "check": "S5_paper_row20_number4",
+      "pass": true,
+      "expected": "0.835",
+      "actual_rounded": "0.835"
+    },
+    {
+      "check": "S5_paper_row21_number1",
+      "pass": true,
+      "expected": "200.00",
+      "actual_rounded": "200.00"
+    },
+    {
+      "check": "S5_paper_row21_number2",
+      "pass": true,
+      "expected": "0.076",
+      "actual_rounded": "0.076"
+    },
+    {
+      "check": "S5_paper_row21_number3",
+      "pass": true,
+      "expected": "0.059",
+      "actual_rounded": "0.059"
+    },
+    {
+      "check": "S5_paper_row21_number4",
+      "pass": true,
+      "expected": "0.919",
+      "actual_rounded": "0.919"
+    },
+    {
+      "check": "S5_paper_row22_number1",
+      "pass": true,
+      "expected": "200.00",
+      "actual_rounded": "200.00"
+    },
+    {
+      "check": "S5_paper_row22_number2",
+      "pass": true,
+      "expected": "0.085",
+      "actual_rounded": "0.085"
+    },
+    {
+      "check": "S5_paper_row22_number3",
+      "pass": true,
+      "expected": "0.068",
+      "actual_rounded": "0.068"
+    },
+    {
+      "check": "S5_paper_row22_number4",
+      "pass": true,
+      "expected": "0.921",
+      "actual_rounded": "0.921"
+    },
+    {
+      "check": "S5_paper_row23_number1",
+      "pass": true,
+      "expected": "199.75",
+      "actual_rounded": "199.75"
+    },
+    {
+      "check": "S5_paper_row23_number2",
+      "pass": true,
+      "expected": "0.089",
+      "actual_rounded": "0.089"
+    },
+    {
+      "check": "S5_paper_row23_number3",
+      "pass": true,
+      "expected": "0.071",
+      "actual_rounded": "0.071"
+    },
+    {
+      "check": "S5_paper_row23_number4",
+      "pass": true,
+      "expected": "0.915",
+      "actual_rounded": "0.915"
+    },
+    {
+      "check": "S5_paper_row24_number1",
+      "pass": true,
+      "expected": "198.40",
+      "actual_rounded": "198.40"
+    },
+    {
+      "check": "S5_paper_row24_number2",
+      "pass": true,
+      "expected": "0.088",
+      "actual_rounded": "0.088"
+    },
+    {
+      "check": "S5_paper_row24_number3",
+      "pass": true,
+      "expected": "0.070",
+      "actual_rounded": "0.070"
+    },
+    {
+      "check": "S5_paper_row24_number4",
+      "pass": true,
+      "expected": "0.914",
+      "actual_rounded": "0.914"
+    },
+    {
+      "check": "S6_schema_and_row_count",
+      "pass": true,
+      "rows": 3
+    },
+    {
+      "check": "S6_reference_Scope",
+      "pass": true
+    },
+    {
+      "check": "S6_reference_Valid_region_share",
+      "pass": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "check": "S6_reference_Mean_environment_effect",
+      "pass": true,
+      "max_absolute_difference": 4.593547764386585e-15
+    },
+    {
+      "check": "S6_reference_Minimum_effect",
+      "pass": true,
+      "max_absolute_difference": 8.902600878712974e-15
+    },
+    {
+      "check": "S6_reference_Maximum_effect",
+      "pass": true,
+      "max_absolute_difference": 4.496403249731884e-15
+    },
+    {
+      "check": "S6_reference_Positive_region_share",
+      "pass": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "check": "S6_paper_row1_number1",
+      "pass": true,
+      "expected": "0.047",
+      "actual_rounded": "0.047"
+    },
+    {
+      "check": "S6_paper_row1_number2",
+      "pass": true,
+      "expected": "0.104",
+      "actual_rounded": "0.104"
+    },
+    {
+      "check": "S6_paper_row1_number3",
+      "pass": true,
+      "expected": "-0.046",
+      "actual_rounded": "-0.046"
+    },
+    {
+      "check": "S6_paper_row1_number4",
+      "pass": true,
+      "expected": "0.252",
+      "actual_rounded": "0.252"
+    },
+    {
+      "check": "S6_paper_row1_number5",
+      "pass": true,
+      "expected": "0.909",
+      "actual_rounded": "0.909"
+    },
+    {
+      "check": "S6_paper_row2_number1",
+      "pass": true,
+      "expected": "0.081",
+      "actual_rounded": "0.081"
+    },
+    {
+      "check": "S6_paper_row2_number2",
+      "pass": true,
+      "expected": "0.044",
+      "actual_rounded": "0.044"
+    },
+    {
+      "check": "S6_paper_row2_number3",
+      "pass": true,
+      "expected": "-0.086",
+      "actual_rounded": "-0.086"
+    },
+    {
+      "check": "S6_paper_row2_number4",
+      "pass": true,
+      "expected": "0.179",
+      "actual_rounded": "0.179"
+    },
+    {
+      "check": "S6_paper_row2_number5",
+      "pass": true,
+      "expected": "0.773",
+      "actual_rounded": "0.773"
+    },
+    {
+      "check": "S6_paper_row3_number1",
+      "pass": true,
+      "expected": "0.294",
+      "actual_rounded": "0.294"
+    },
+    {
+      "check": "S6_paper_row3_number2",
+      "pass": true,
+      "expected": "0.046",
+      "actual_rounded": "0.046"
+    },
+    {
+      "check": "S6_paper_row3_number3",
+      "pass": true,
+      "expected": "-0.025",
+      "actual_rounded": "-0.025"
+    },
+    {
+      "check": "S6_paper_row3_number4",
+      "pass": true,
+      "expected": "0.123",
+      "actual_rounded": "0.123"
+    },
+    {
+      "check": "S6_paper_row3_number5",
+      "pass": true,
+      "expected": "0.933",
+      "actual_rounded": "0.933"
+    },
+    {
+      "check": "S7_schema_and_row_count",
+      "pass": true,
+      "rows": 2
+    },
+    {
+      "check": "S7_reference_Country",
+      "pass": true
+    },
+    {
+      "check": "S7_reference_Region_count",
+      "pass": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "check": "S7_reference_Mean_environment_effect",
+      "pass": true,
+      "max_absolute_difference": 1.6028844918025698e-15
+    },
+    {
+      "check": "S7_reference_Median",
+      "pass": true,
+      "max_absolute_difference": 1.897787482718627e-15
+    },
+    {
+      "check": "S7_reference_Minimum",
+      "pass": true,
+      "max_absolute_difference": 6.38378239159465e-15
+    },
+    {
+      "check": "S7_reference_Maximum",
+      "pass": true,
+      "max_absolute_difference": 3.1086244689504383e-15
+    },
+    {
+      "check": "S7_reference_Variance",
+      "pass": true,
+      "max_absolute_difference": 3.0010716134398763e-16
+    },
+    {
+      "check": "S7_paper_row1_number1",
+      "pass": true,
+      "expected": "27",
+      "actual_rounded": "27"
+    },
+    {
+      "check": "S7_paper_row1_number2",
+      "pass": true,
+      "expected": "0.064",
+      "actual_rounded": "0.064"
+    },
+    {
+      "check": "S7_paper_row1_number3",
+      "pass": true,
+      "expected": "0.084",
+      "actual_rounded": "0.084"
+    },
+    {
+      "check": "S7_paper_row1_number4",
+      "pass": true,
+      "expected": "-0.170",
+      "actual_rounded": "-0.170"
+    },
+    {
+      "check": "S7_paper_row1_number5",
+      "pass": true,
+      "expected": "0.142",
+      "actual_rounded": "0.142"
+    },
+    {
+      "check": "S7_paper_row1_number6",
+      "pass": true,
+      "expected": "0.00514",
+      "actual_rounded": "0.00514"
+    },
+    {
+      "check": "S7_paper_row2_number1",
+      "pass": true,
+      "expected": "50",
+      "actual_rounded": "50"
+    },
+    {
+      "check": "S7_paper_row2_number2",
+      "pass": true,
+      "expected": "0.029",
+      "actual_rounded": "0.029"
+    },
+    {
+      "check": "S7_paper_row2_number3",
+      "pass": true,
+      "expected": "0.028",
+      "actual_rounded": "0.028"
+    },
+    {
+      "check": "S7_paper_row2_number4",
+      "pass": true,
+      "expected": "-0.006",
+      "actual_rounded": "-0.006"
+    },
+    {
+      "check": "S7_paper_row2_number5",
+      "pass": true,
+      "expected": "0.083",
+      "actual_rounded": "0.083"
+    },
+    {
+      "check": "S7_paper_row2_number6",
+      "pass": true,
+      "expected": "0.00039",
+      "actual_rounded": "0.00039"
+    },
+    {
+      "check": "Table_S1_descriptive_metadata",
+      "pass": true,
+      "rows": 18
+    },
+    {
+      "check": "Table_S2_descriptive_metadata",
+      "pass": true,
+      "rows": 20
+    },
+    {
+      "check": "Table_S3_descriptive_metadata",
+      "pass": true,
+      "rows": 5
+    },
+    {
+      "check": "directional_claim_Scope",
+      "pass": true
+    },
+    {
+      "check": "directional_claim_Valid_grid_cell_count",
+      "pass": true
+    },
+    {
+      "check": "directional_claim_Economic_direction_coefficient",
+      "pass": true
+    },
+    {
+      "check": "directional_claim_Educational_direction_coefficient",
+      "pass": true
+    },
+    {
+      "check": "directional_claim_Linear_fit_R2",
+      "pass": true
+    },
+    {
+      "check": "directional_claim_Higher_economy_stronger_environment_effect",
+      "pass": true
+    },
+    {
+      "check": "directional_claim_Higher_education_weaker_environment_effect",
+      "pass": true
+    },
+    {
+      "check": "economic_amplification_direction_in_all_scopes",
+      "pass": true
+    },
+    {
+      "check": "educational_buffering_direction_in_all_scopes",
+      "pass": true
+    },
+    {
+      "check": "Model including an environmental cumulative window_prediction_equals_mask0",
+      "pass": true
+    },
+    {
+      "check": "No-environment comparison model_prediction_equals_mask0",
+      "pass": true
+    },
+    {
+      "check": "main_model_RMSE_from_yearly_folds",
+      "pass": true,
+      "rmse": 0.26271023766698265,
+      "feature_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "prediction_n": 335
+    },
+    {
+      "check": "Figure_1_environment_effect_heatmap.png_pixel_identity",
+      "pass": true,
+      "shape": [
+        2640,
+        1364,
+        4
+      ],
+      "reference_shape": [
+        2640,
+        1364,
+        4
+      ],
+      "different_pixels": 0,
+      "sha256": "d2fdbc9dec90e799054f889d288f78166bbd9ccf052fca6a15cbcab8a53b49bd",
+      "reference_sha256": "d2fdbc9dec90e799054f889d288f78166bbd9ccf052fca6a15cbcab8a53b49bd",
+      "byte_identical": true
+    },
+    {
+      "check": "Figure_2_2024_spatial_map.png_pixel_identity",
+      "pass": true,
+      "shape": [
+        2308,
+        4856,
+        4
+      ],
+      "reference_shape": [
+        2308,
+        4856,
+        4
+      ],
+      "different_pixels": 0,
+      "sha256": "bce1b02931c711a170da6571cad4475bdcf9b8e0f022076d0edd5cf9eda8c81f",
+      "reference_sha256": "bce1b02931c711a170da6571cad4475bdcf9b8e0f022076d0edd5cf9eda8c81f",
+      "byte_identical": true
+    },
+    {
+      "check": "Figure_3_2024_country_context_heatmaps.png_pixel_identity",
+      "pass": true,
+      "shape": [
+        1248,
+        2990,
+        4
+      ],
+      "reference_shape": [
+        1248,
+        2990,
+        4
+      ],
+      "different_pixels": 0,
+      "sha256": "787d3bad99981be5a6e2f136539f33dcf088aac9cb20a10e7029645794dee2d1",
+      "reference_sha256": "787d3bad99981be5a6e2f136539f33dcf088aac9cb20a10e7029645794dee2d1",
+      "byte_identical": true
+    }
+  ],
+  "environment": {
+    "python": "3.12.8 | packaged by conda-forge | (main, Dec  5 2024, 08:43:59) [Clang 18.1.8 ]",
+    "platform": "macOS-15.7.2-arm64-arm-64bit",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "3.0.3",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.0",
+      "matplotlib": "3.10.8",
+      "geopandas": "1.1.3",
+      "shapely": "2.1.2",
+      "pillow": "11.3.0",
+      "openpyxl": "3.1.5",
+      "pyproj": "3.7.2",
+      "pyogrio": "0.12.1",
+      "threadpoolctl": "3.6.0"
+    },
+    "map_font_filename": "Songti.ttc",
+    "map_font_sha256": "6873ac2ccab5c2e74d87d6b690f3773098dd6a6238805363a3b3567f2caf6f47"
+  },
+  "data_stage": "analysis-ready component indicators and annual outcome series",
+  "scientific_and_release_status": "Reproduction does not verify upstream raw-data processing or scientific assumptions."
+}

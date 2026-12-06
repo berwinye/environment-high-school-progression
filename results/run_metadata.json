@@ -1,0 +1,17 @@
+{
+  "mode": "fresh_from_component_indicators",
+  "network_used": false,
+  "input_directory": "data/clean_panel",
+  "completed_steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "elapsed_seconds": 129.25506615638733,
+  "python": "3.12.8 | packaged by conda-forge | (main, Dec  5 2024, 08:43:59) [Clang 18.1.8 ]",
+  "platform": "macOS-15.7.2-arm64-arm-64bit"
+}

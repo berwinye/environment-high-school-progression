@@ -1,0 +1,6 @@
+﻿Model,Factor windows,Inertia,Other inputs
+Current-year model without inertia,"Econ, Edu, Env: current",No inertia,"Two-/three-factor interactions; country, region, year, outcome type and indicator counts"
+Current-year model with inertia,"Econ, Edu, Env: current",Previous-year outcome,Same as above
+Economic cumulative-window comparison model,"Econ: t−14 to t; Edu, Env: current",Previous-year outcome,Same as above
+Environmental cumulative-window model,"Econ, Env: t−14 to t; Edu: current",Previous-year outcome,Same as above
+No-environment comparison model,Econ: t−14 to t; Edu: current; no Env,Previous-year outcome,"Econ × Edu; country, region, year, outcome type and indicator counts"
